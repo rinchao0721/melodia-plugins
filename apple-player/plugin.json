@@ -1,0 +1,18 @@
+{
+  "format": 2,
+  "kind": "sandbox",
+  "id": "com.melodia.appleplayer",
+  "name": "Apple Music 风格桌面播放页",
+  "version": "1.0.0",
+  "author": "Melodia",
+  "description": "仿 Apple Music 的桌面端全屏歌词页：模糊封面动态背景，有歌词时左封面右歌词，无歌词时封面居中。需要 API 1.13 宿主。",
+  "apiVersion": "1.13",
+  "platforms": [
+    "desktop"
+  ],
+  "contributes": {
+    "playerLayouts": {
+      "desktop.lyricsView": "ui/lyrics.json"
+    }
+  }
+}

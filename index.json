@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-08",
   "plugins": [
     {
       "id": "com.melodia.discordpresence",
@@ -110,6 +110,30 @@
         "url": "https://github.com/rinchao0721/melodia-plugins/releases/download/mist-player-v1.1.0/mist-player.melodiaplugin",
         "sha256": "c80ab4ea667abb12e984c0183b7ab6c26cd97a645247698fd98f7ffe477e455a",
         "size": 5376
+      }
+    },
+    {
+      "id": "com.melodia.appleplayer",
+      "name": "Apple Music 风格桌面播放页",
+      "version": "1.0.0",
+      "kind": "sandbox",
+      "author": "Melodia",
+      "authorUrl": "https://github.com/rinchao0721",
+      "description": "仿 Apple Music 的桌面端全屏歌词页：模糊封面动态背景，有歌词时左封面右歌词，无歌词时封面居中。需要 API 1.13 宿主。",
+      "platforms": ["desktop"],
+      "apiVersion": "1.13",
+      "permissions": [],
+      "source": "https://github.com/rinchao0721/melodia-plugins/tree/apple-player-v1.0.0/apple-player",
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/rinchao0721/melodia-plugins/8067541bbee4418652ddab6a11bf4b216d67d48b/apple-player/screenshots/lyrics.png",
+          "label": "歌词页"
+        }
+      ],
+      "download": {
+        "url": "https://github.com/rinchao0721/melodia-plugins/releases/download/apple-player-v1.0.0/apple-player.melodiaplugin",
+        "sha256": "1273836fa308523a47347a90abc1396cdd12a41b77d3b93b6fa01766e2895364",
+        "size": 1844
       }
     },
     {
