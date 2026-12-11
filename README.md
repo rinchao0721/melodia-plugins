@@ -1,10 +1,10 @@
 # Melodia 插件目录
 
-[Melodia](https://github.com/rinchao0721/Melodia) 应用内「插件目录」读取的就是这里的 `index.json`。
+[Melodia](https://github.com/ShuiGongYU/Melodia) 应用内「插件目录」读取的就是这里的 `index.json`。
 
-- **在线浏览与下载**：<https://rinchao0721.github.io/melodia-plugins/>
-- **插件规范**：[plugin-format.md](https://github.com/rinchao0721/Melodia/blob/dev/docs/plugin-format.md)，写插件前先看这份
-- **目录格式**：[plugin-catalog.md](https://github.com/rinchao0721/Melodia/blob/dev/docs/plugin-catalog.md)
+- **在线浏览与下载**：<https://shuigongyu.github.io/melodia-plugins/>
+- **插件规范**：[plugin-format.md](https://github.com/ShuiGongYU/Melodia/blob/dev/docs/plugin-format.md)，写插件前先看这份
+- **目录格式**：[plugin-catalog.md](https://github.com/ShuiGongYU/Melodia/blob/dev/docs/plugin-catalog.md)
 
 ## 提交插件
 
@@ -36,7 +36,7 @@
 
 `id`、`version`、`kind` 要和包内 `plugin.json` 一致，否则应用会拒绝安装。`download.url` 只能是 https，`size` 是插件包的字节数；沙盒插件不超过 10MB，原生插件不超过 200MB。`authorUrl` 可选，仅限 https，用于在目录网页和 Release 页把作者名做成链接。`screenshots` 可选，用于在目录网页展示预览图（仅限 https，可填图片地址字符串或 `{ "url": "...", "label": "说明" }`）。
 
-字段说明见 [plugin-catalog.md](https://github.com/rinchao0721/Melodia/blob/dev/docs/plugin-catalog.md)。
+字段说明见 [plugin-catalog.md](https://github.com/ShuiGongYU/Melodia/blob/dev/docs/plugin-catalog.md)。
 
 源码在本仓库的插件，需提交 `<插件目录>/<插件目录名>.melodiaplugin` 产物（`download.url` 中的 tag 格式为 `<目录名>-v<version>`），合并后会自动发布对应的 GitHub Release。
 
